@@ -208,7 +208,16 @@
           "away": "영남의대 포지션",
           "gameLabel": "영7",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [
+            {
+              "name": "박성제",
+              "minutes": [
+                50
+              ]
+            }
+          ],
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "roundOrder": 3,
@@ -231,8 +240,30 @@
           "home": "건양의대OB",
           "away": "충남의대 멤피스",
           "gameLabel": "영9",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "조형준",
+              "minutes": [
+                43
+              ]
+            },
+            {
+              "name": "차현재",
+              "minutes": [
+                50
+              ]
+            }
+          ],
+          "awayScorers": [
+            {
+              "name": "추평강",
+              "minutes": [
+                39
+              ]
+            }
+          ],
+          "homeScore": 2,
+          "awayScore": 1
         },
         {
           "roundOrder": 4,
