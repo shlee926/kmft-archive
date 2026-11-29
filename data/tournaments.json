@@ -63,7 +63,7 @@
           ],
           "awayScorers": [
             {
-              "name": "신재민",
+              "name": "신재문",
               "minutes": [
                 11
               ]
@@ -97,7 +97,7 @@
               ]
             },
             {
-              "name": "오은진",
+              "name": "오호진",
               "minutes": [
                 43
               ]
@@ -138,7 +138,7 @@
           "gameLabel": "영4",
           "homeScorers": [
             {
-              "name": "유형규",
+              "name": "유현규",
               "minutes": [
                 6
               ]
@@ -147,7 +147,7 @@
           "awayScorers": [],
           "homeScore": 1,
           "awayScore": 0,
-          "note": "퇴장: 원광대OB 이경욱(48') · 경상OB 서민석(48', 경고누적)"
+          "note": "퇴장: 원광대OB 이경묵(48') · 경상OB 서민석(48', 경고누적)"
         },
         {
           "roundOrder": 2,
@@ -360,7 +360,8 @@
               "name": "위성재",
               "minutes": [
                 25
-              ]
+              ],
+              "wc": true
             }
           ],
           "awayScorers": [],
