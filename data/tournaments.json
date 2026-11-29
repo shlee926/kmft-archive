@@ -297,7 +297,17 @@
           "away": "천안FC",
           "gameLabel": "영10",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [
+            {
+              "name": "이석민",
+              "minutes": [
+                18,
+                45
+              ]
+            }
+          ],
+          "homeScore": 0,
+          "awayScore": 2
         },
         {
           "roundOrder": 4,
@@ -309,7 +319,10 @@
           "away": "충남의대 멤피스",
           "gameLabel": "영11",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [],
+          "homeScore": 0,
+          "awayScore": 3,
+          "note": "경상OB 기권 (부상으로 엔트리 11명 미달) · 0:3 처리"
         },
         {
           "roundOrder": 4,
@@ -421,7 +434,9 @@
           "away": "충청",
           "gameLabel": "베4",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [],
+          "homeScore": 0,
+          "awayScore": 0
         },
         {
           "roundOrder": 5,
