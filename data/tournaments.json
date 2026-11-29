@@ -381,8 +381,39 @@
           "home": "충남의대 멤피스",
           "away": "영남의대 포지션",
           "gameLabel": "영14",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "장유성",
+              "minutes": [
+                6,
+                24,
+                45,
+                49
+              ]
+            },
+            {
+              "name": "추평강",
+              "minutes": [
+                5
+              ]
+            },
+            {
+              "name": "최현중",
+              "minutes": [
+                19
+              ]
+            }
+          ],
+          "awayScorers": [
+            {
+              "name": "김찬주",
+              "minutes": [
+                39
+              ]
+            }
+          ],
+          "homeScore": 6,
+          "awayScore": 1
         },
         {
           "roundOrder": 1,
