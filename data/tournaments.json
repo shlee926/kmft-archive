@@ -53,8 +53,30 @@
           "home": "원광대OB",
           "away": "성남영맨",
           "gameLabel": "영1",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "구형본",
+              "minutes": [
+                44
+              ]
+            }
+          ],
+          "awayScorers": [
+            {
+              "name": "신재민",
+              "minutes": [
+                11
+              ]
+            },
+            {
+              "name": "이정환",
+              "minutes": [
+                15
+              ]
+            }
+          ],
+          "homeScore": 1,
+          "awayScore": 2
         },
         {
           "roundOrder": 1,
@@ -66,7 +88,23 @@
           "away": "건양의대OB",
           "gameLabel": "영2",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [
+            {
+              "name": "조형준",
+              "minutes": [
+                3,
+                16
+              ]
+            },
+            {
+              "name": "오은진",
+              "minutes": [
+                43
+              ]
+            }
+          ],
+          "homeScore": 0,
+          "awayScore": 3
         },
         {
           "roundOrder": 1,
@@ -78,7 +116,16 @@
           "away": "천안FC",
           "gameLabel": "영3",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [
+            {
+              "name": "김동호",
+              "minutes": [
+                10
+              ]
+            }
+          ],
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "roundOrder": 2,
@@ -89,8 +136,18 @@
           "home": "원광대OB",
           "away": "경상OB",
           "gameLabel": "영4",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "유형규",
+              "minutes": [
+                6
+              ]
+            }
+          ],
+          "awayScorers": [],
+          "homeScore": 1,
+          "awayScore": 0,
+          "note": "퇴장: 원광대OB 이경욱(48') · 경상OB 서민석(48', 경고누적)"
         },
         {
           "roundOrder": 2,
@@ -102,7 +159,16 @@
           "away": "건양의대OB",
           "gameLabel": "영5",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [
+            {
+              "name": "이원철",
+              "minutes": [
+                5
+              ]
+            }
+          ],
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "roundOrder": 2,
@@ -113,8 +179,24 @@
           "home": "영남의대 포지션",
           "away": "천안FC",
           "gameLabel": "영6",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "박성제",
+              "minutes": [
+                36
+              ]
+            }
+          ],
+          "awayScorers": [
+            {
+              "name": "김진희",
+              "minutes": [
+                5
+              ]
+            }
+          ],
+          "homeScore": 1,
+          "awayScore": 1
         },
         {
           "roundOrder": 3,
@@ -221,8 +303,17 @@
           "home": "성남베테랑",
           "away": "충청",
           "gameLabel": "베1",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "차민수",
+              "minutes": [
+                27
+              ]
+            }
+          ],
+          "awayScorers": [],
+          "homeScore": 1,
+          "awayScore": 0
         },
         {
           "roundOrder": 2,
@@ -233,8 +324,17 @@
           "home": "충청",
           "away": "FC MEDICALS",
           "gameLabel": "베2",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "위성재",
+              "minutes": [
+                25
+              ]
+            }
+          ],
+          "awayScorers": [],
+          "homeScore": 1,
+          "awayScore": 0
         },
         {
           "roundOrder": 3,
