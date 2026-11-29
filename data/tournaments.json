@@ -360,8 +360,17 @@
           "home": "성남영맨",
           "away": "천안FC",
           "gameLabel": "영13",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "임종덕",
+              "minutes": [
+                44
+              ]
+            }
+          ],
+          "awayScorers": [],
+          "homeScore": 1,
+          "awayScore": 0
         },
         {
           "roundOrder": 5,
