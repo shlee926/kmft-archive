@@ -524,7 +524,13 @@
           "home": "FC MEDICALS",
           "away": "성남베테랑",
           "gameLabel": "베6",
-          "homeScorers": [],
+          "homeScorers": [
+            {
+              "name": "권민",
+              "minutes": [],
+              "wc": true
+            }
+          ],
           "awayScorers": [],
           "homeScore": 1,
           "awayScore": 0
