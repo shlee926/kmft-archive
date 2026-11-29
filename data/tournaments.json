@@ -228,8 +228,30 @@
           "home": "성남영맨",
           "away": "경상OB",
           "gameLabel": "영8",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "임성웅",
+              "minutes": [
+                22
+              ]
+            },
+            {
+              "name": "김정식",
+              "minutes": [
+                41
+              ]
+            }
+          ],
+          "awayScorers": [
+            {
+              "name": "이산성",
+              "minutes": [
+                4
+              ]
+            }
+          ],
+          "homeScore": 2,
+          "awayScore": 1
         },
         {
           "roundOrder": 3,
