@@ -485,7 +485,9 @@
           "away": "성남베테랑",
           "gameLabel": "베6",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [],
+          "homeScore": 1,
+          "awayScore": 0
         }
       ],
       "awards": {},
