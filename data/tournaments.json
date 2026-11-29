@@ -346,7 +346,16 @@
           "away": "성남베테랑",
           "gameLabel": "베3",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [
+            {
+              "name": "오국택",
+              "minutes": [
+                20
+              ]
+            }
+          ],
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "roundOrder": 4,
