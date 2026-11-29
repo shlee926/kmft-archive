@@ -333,8 +333,23 @@
           "home": "건양의대OB",
           "away": "영남의대 포지션",
           "gameLabel": "영12",
-          "homeScorers": [],
-          "awayScorers": []
+          "homeScorers": [
+            {
+              "name": "차현재",
+              "minutes": [
+                2
+              ]
+            },
+            {
+              "name": "조형준",
+              "minutes": [
+                "50+1"
+              ]
+            }
+          ],
+          "awayScorers": [],
+          "homeScore": 2,
+          "awayScore": 0
         },
         {
           "roundOrder": 5,
