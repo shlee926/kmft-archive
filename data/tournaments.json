@@ -463,7 +463,17 @@
           "away": "FC MEDICALS",
           "gameLabel": "베5",
           "homeScorers": [],
-          "awayScorers": []
+          "awayScorers": [
+            {
+              "name": "권민",
+              "minutes": [
+                13
+              ],
+              "wc": true
+            }
+          ],
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "roundOrder": 5,
