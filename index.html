@@ -1561,7 +1561,7 @@ function hasTabContent(t, tab) {
     case 'info':      return !!(t.notice || t.rules || (t.venueImages && t.venueImages.length));
     case 'results':   return !!(t.matches && t.matches.length);
     case 'standings': return !t.hideStandings && !!(t.matches && t.matches.length && t.leagues && t.leagues.length);
-    case 'awards':    return !!((t.awards && Object.keys(t.awards).length) || t.awardsPhoto);
+    case 'awards':    return !!((t.awards && Object.keys(t.awards).length) || t.awardsPhoto || (t.awardPhotos && t.awardPhotos.length));
     case 'teams':     return !!(t.leagues && t.leagues.some(l => (l.teams || []).length));
     case 'register':  return !!(t.registration && (t.registration.open || t.registration.apiEndpoint));
   }
@@ -2215,6 +2215,29 @@ function renderAwards(panel, t) {
     container.appendChild(card);
   }
   panel.appendChild(container);
+  renderAwardPhotos(panel, t);
+}
+
+// 시상식 사진 토글 (awardPhotos: [{src, caption}])
+function renderAwardPhotos(panel, t) {
+  const photos = t.awardPhotos || [];
+  if (!photos.length) return;
+  const details = document.createElement('details');
+  details.className = 'schedule-images-toggle award-photos-toggle';
+  const summary = document.createElement('summary');
+  summary.innerHTML = `📷 <span>시상식 사진 보기 (${photos.length}장)</span>`;
+  details.appendChild(summary);
+  const grid = el('div', { class: 'venue-grid', style: 'margin-top:14px' });
+  for (const p of photos) {
+    const src = typeof p === 'string' ? p : p.src;
+    const caption = typeof p === 'string' ? '' : (p.caption || '');
+    const fig = el('figure', { class: 'venue-card' });
+    fig.appendChild(el('img', { src, alt: caption, loading: 'lazy', onclick: () => openLightbox(src) }));
+    if (caption) fig.appendChild(el('figcaption', {}, caption));
+    grid.appendChild(fig);
+  }
+  details.appendChild(grid);
+  panel.appendChild(details);
 }
 
 function formatPerson(p, showGoals) {

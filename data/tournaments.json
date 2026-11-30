@@ -599,6 +599,12 @@
           "src": "assets/venues/2026-fall/bracket-schedule.png",
           "caption": "원본 최종 대진표 및 일정표"
         }
+      ],
+      "awardPhotos": [
+        {
+          "src": "assets/awards/2026-fall/veteran-champion.jpg",
+          "caption": "베테랑 리그 우승 · 성남베테랑"
+        }
       ]
     },
     {
