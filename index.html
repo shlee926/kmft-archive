@@ -1561,7 +1561,7 @@ function hasTabContent(t, tab) {
     case 'info':      return !!(t.notice || t.rules || (t.venueImages && t.venueImages.length));
     case 'results':   return !!(t.matches && t.matches.length);
     case 'standings': return !t.hideStandings && !!(t.matches && t.matches.length && t.leagues && t.leagues.length);
-    case 'awards':    return !!(t.awards && Object.keys(t.awards).length);
+    case 'awards':    return !!((t.awards && Object.keys(t.awards).length) || t.awardsPhoto);
     case 'teams':     return !!(t.leagues && t.leagues.some(l => (l.teams || []).length));
     case 'register':  return !!(t.registration && (t.registration.open || t.registration.apiEndpoint));
   }
@@ -2174,8 +2174,7 @@ function escapeHtml(s) {
 function renderAwards(panel, t) {
   const awards = t.awards || {};
   const keys = Object.keys(awards);
-  if (!keys.length) { panel.appendChild(el('div', { class: 'empty' }, '시상 결과가 아직 등록되지 않았습니다.')); return; }
-  // 상단 단체 사진 (awardsPhoto 필드가 있을 때)
+  // 상단 단체 사진 (awardsPhoto 필드가 있을 때) — awards가 비어있어도 사진은 노출
   if (t.awardsPhoto) {
     const photo = t.awardsPhoto;
     const src = typeof photo === 'string' ? photo : photo.src;
@@ -2184,6 +2183,10 @@ function renderAwards(panel, t) {
     fig.appendChild(el('img', { src, alt: caption, loading: 'lazy', onclick: () => openLightbox(src) }));
     if (caption) fig.appendChild(el('figcaption', {}, caption));
     panel.appendChild(fig);
+  }
+  if (!keys.length) {
+    panel.appendChild(el('div', { class: 'empty' }, '시상 결과가 아직 등록되지 않았습니다.'));
+    return;
   }
   const container = el('div', { class: 'awards' });
   for (const k of keys) {
