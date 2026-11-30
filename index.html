@@ -1585,9 +1585,43 @@ function tabLabel(t, tab) {
   return DEFAULT_TAB_LABELS[tab] || '';
 }
 
+// 대회 상태 판정
+// - 'completed': 시상 결과(champion)가 입력됨
+// - 'upcoming': 접수 중이거나, 경기 결과가 전혀 입력되지 않음
+// - 'ongoing':  그 외 (경기 결과 일부 입력된 진행 중 상태)
+function tournamentStatus(t) {
+  if (!t) return 'upcoming';
+  if (t.status === 'cancelled') return 'cancelled';
+  // awards에 champion이 하나라도 있으면 완료
+  const awards = t.awards || {};
+  const hasChampion = Object.values(awards).some(a => a && (a.champion || a.winner));
+  if (hasChampion) return 'completed';
+  // 접수 중이면 예정
+  if (t.registration && t.registration.open) return 'upcoming';
+  // 경기 결과가 하나도 없으면 예정
+  const matches = t.matches || [];
+  const hasAnyScore = matches.some(m => m.homeScore != null && m.awayScore != null);
+  if (!hasAnyScore) return 'upcoming';
+  return 'ongoing';
+}
+
+// 대회 상태별 탭 표시 순서
+function tabOrder(t) {
+  const status = tournamentStatus(t);
+  if (status === 'completed') {
+    // 끝난 대회: 결과 중심 — 시상 → 순위 → 경기 결과 → 참가팀 → 대회 안내 → 등록 현황
+    return ['awards', 'standings', 'results', 'teams', 'info', 'register'];
+  }
+  if (status === 'ongoing') {
+    // 진행 중: 라이브 중심 — 순위 → 경기 결과 → 시상 → 참가팀 → 대회 안내 → 등록 현황
+    return ['standings', 'results', 'awards', 'teams', 'info', 'register'];
+  }
+  // 예정/접수 중/취소: 안내 중심
+  return ['info', 'register', 'teams', 'results', 'standings', 'awards'];
+}
+
 function firstAvailableTab(t) {
-  const order = ['info', 'results', 'standings', 'awards', 'teams', 'register'];
-  for (const tab of order) if (hasTabContent(t, tab)) return tab;
+  for (const tab of tabOrder(t)) if (hasTabContent(t, tab)) return tab;
   return 'info';
 }
 
@@ -1806,11 +1840,15 @@ function renderTabs() {
   if (!currentTab || !hasTabContent(t, currentTab)) {
     currentTab = firstAvailableTab(t);
   }
+  // 대회 상태별 탭 순서를 CSS order로 적용 (DOM 순서는 유지)
+  const orderMap = {};
+  tabOrder(t).forEach((name, i) => { orderMap[name] = i; });
   for (const b of document.querySelectorAll('#tabs .tab')) {
     const tab = b.dataset.tab;
     const has = hasTabContent(t, tab);
     b.hidden = !has;
     b.textContent = tabLabel(t, tab);
+    b.style.order = orderMap[tab] != null ? String(orderMap[tab]) : '99';
     const on = tab === currentTab;
     b.setAttribute('aria-selected', on ? 'true' : 'false');
     b.onclick = () => { currentTab = tab; renderTabs(); renderPanel(); };
