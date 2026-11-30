@@ -602,6 +602,10 @@
       ],
       "awardPhotos": [
         {
+          "src": "assets/awards/2026-fall/young-champion.jpg",
+          "caption": "영맨 리그 우승 · 건양의대OB"
+        },
+        {
           "src": "assets/awards/2026-fall/young-runnerup.jpg",
           "caption": "영맨 리그 준우승 · 성남영맨"
         },
